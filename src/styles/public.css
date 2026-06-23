@@ -1,9 +1,4 @@
-/* ===============================
-   THEME ROOT (PALET WARNA)
-================================ */
-/* ========================= */
-/* THEME VARIABLES */
-/* ========================= */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
 
 :root {
   --bg-primary: #ffffff;
@@ -2668,8 +2663,8 @@ body {
   gap: 30px;
 }
 
-@media (max-width: 1100px){
-  .products-grid{
+@media (max-width: 1100px) {
+  .products-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
@@ -3692,16 +3687,16 @@ section.products-section-modern .products-grid {
   gap: 45px !important;
 }
 
-@media (max-width: 1100px){
+@media (max-width: 1100px) {
   section.products-section-modern .products-grid {
     grid-template-columns: repeat(2, 1fr) !important;
-  } 
+  }
 }
 
-@media (max-width: 640px){
+@media (max-width: 640px) {
   section.products-section-modern .products-grid {
     grid-template-columns: repeat(1, 1fr) !important;
-  } 
+  }
 }
 
 section.products-section-modern .product-card {
@@ -3749,8 +3744,8 @@ section.products-section-modern .product-link {
   justify-content: space-between;
 }
 
-@media (max-width: 520px){
-  .public-header-container{
+@media (max-width: 520px) {
+  .public-header-container {
     padding: 0;
     justify-content: center;
   }
@@ -5018,15 +5013,15 @@ body {
 
 /* BUTTON */
 
-.link-back{
+.link-back {
   margin-left: 3rem;
   margin-top: 2rem;
-  a{
+  a {
     text-decoration: none;
     color: #2f5fb8;
     font-size: 1.2rem;
     transition: all 0.2s ease;
-    &:hover{
+    &:hover {
       color: #79a1eb;
     }
   }
@@ -5085,8 +5080,10 @@ body {
   }
 }
 
-@media (min-width: 640px){
-  .system-card { max-width: 45vw; }
+@media (min-width: 640px) {
+  .system-card {
+    max-width: 45vw;
+  }
 }
 
 .system-card {
@@ -5840,4 +5837,2819 @@ body,
 
 .glow-card:hover::before {
   opacity: 1;
+}
+.nowrap-text {
+  white-space: nowrap;
+}
+.kms-hero-left {
+  width: 50%;
+}
+.kms-title {
+  display: flex;
+  flex-direction: column;
+  font-size: 72px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.title-dark {
+  color: #0f172a;
+}
+
+.title-blue {
+  color: #2563eb;
+}
+
+.kms-title {
+  font-size: 60px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.kms-title span {
+  display: block;
+}
+
+.title-dark {
+  color: #0f172a;
+}
+
+.title-blue {
+  color: #2563eb;
+}
+/* ================= KMS HERO SECTION MODIFICATIONS ================= */
+.kms-hero {
+  background: radial-gradient(circle at 85% 15%, #e0ebff 0%, #ffffff 70%);
+  padding: 80px 0;
+  overflow: hidden;
+  font-family: "Inter", sans-serif;
+}
+
+.kms-hero-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  gap: 40px;
+}
+
+/* Kiri Styling */
+.kms-hero-left {
+  flex: 1;
+  max-width: 600px;
+}
+
+.kms-hero-left .hero-badge {
+  background-color: #eff6ff;
+  color: #2563eb;
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  display: inline-block;
+  margin-bottom: 24px;
+}
+
+.kms-title {
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #0f172a;
+  margin-bottom: 16px;
+}
+
+.kms-title-blue {
+  display: block;
+  color: #2563eb;
+}
+
+.kms-desc {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #64748b;
+  margin-bottom: 36px;
+}
+
+/* Search Box Layout */
+.kms-search-box {
+  display: flex;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 6px;
+  box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.05),
+    0 8px 10px -6px rgba(37, 99, 235, 0.05);
+  margin-bottom: 24px;
+  max-width: 520px;
+}
+
+.search-input-wrapper {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  padding-left: 16px;
+}
+
+.search-icon-inside {
+  color: #94a3b8;
+  margin-right: 12px;
+  font-size: 16px;
+}
+
+.kms-search-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #334155;
+  background: transparent;
+}
+
+.kms-search-box input::placeholder {
+  color: #94a3b8;
+}
+
+.search-submit-btn {
+  background-color: #0061ff;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.search-submit-btn:hover {
+  background-color: #2563eb;
+}
+
+/* Tag Populer */
+.kms-popular-tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.tag-label {
+  color: #64748b;
+  margin-right: 4px;
+}
+
+.tag-item {
+  background-color: #f1f5f9;
+  color: #475569;
+  padding: 4px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tag-item:hover {
+  background-color: #e2e8f0;
+  color: #1e293b;
+}
+
+/* Kanan Visual/Ilustrasi CSS (Claymorphic / Soft Glass Effect) */
+.kms-hero-right-visual {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.visual-bg-glow {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(
+    circle,
+    rgba(219, 234, 254, 0.8) 0%,
+    rgba(255, 255, 255, 0) 70%
+  );
+  z-index: 1;
+}
+
+.main-window-card {
+  position: relative;
+  width: 380px;
+  height: 280px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.05),
+    0 0 0 1px rgba(0, 0, 0, 0.02);
+  z-index: 2;
+  padding: 16px;
+}
+
+.window-dots {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.window-dots .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #cbd5e1;
+}
+
+.window-sidebar-mock {
+  width: 60px;
+  height: 120px;
+  background: #f8fafc;
+  border-radius: 6px;
+  position: absolute;
+  left: 16px;
+}
+
+.window-search-mock {
+  width: 180px;
+  height: 16px;
+  background: #f1f5f9;
+  border-radius: 10px;
+  position: absolute;
+  right: 16px;
+  top: 16px;
+}
+
+/* Folder Icon Design */
+.center-folder-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -40%);
+  width: 120px;
+  height: 90px;
+}
+
+.folder-back {
+  width: 100%;
+  height: 100%;
+  background: #3b82f6;
+  border-radius: 12px;
+  position: absolute;
+  bottom: 0;
+  box-shadow: 0 10px 20px rgba(59, 130, 246, 0.2);
+}
+
+.folder-back::before {
+  content: "";
+  width: 40px;
+  height: 15px;
+  background: #3b82f6;
+  position: absolute;
+  top: -8px;
+  left: 0;
+  border-radius: 6px 6px 0 0;
+}
+
+.folder-paper {
+  width: 96px;
+  height: 75px;
+  background: #ffffff;
+  position: absolute;
+  bottom: 10px;
+  left: 12px;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.folder-front {
+  width: 100%;
+  height: 80px;
+  background: #1d4ed8;
+  position: absolute;
+  bottom: 0;
+  border-radius: 0 0 12px 12px;
+  clip-path: polygon(0 15%, 100% 0, 100% 100%, 0 100%);
+}
+
+/* Floating Badges */
+.floating-ui-card {
+  position: absolute;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05),
+    0 8px 10px -6px rgba(0, 0, 0, 0.03);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+}
+
+.card-chart {
+  width: 45px;
+  height: 45px;
+  left: -24px;
+  top: 80px;
+  display: flex;
+  gap: 3px;
+  align-items: flex-end;
+  padding: 10px;
+}
+
+.bar-mock {
+  width: 6px;
+  height: 15px;
+  background: #3b82f6;
+  border-radius: 2px;
+}
+.bar-mock.tall {
+  height: 25px;
+}
+
+.card-doc {
+  width: 45px;
+  height: 45px;
+  left: 16px;
+  bottom: -20px;
+}
+.mock-doc-icon {
+  color: #3b82f6;
+  font-size: 18px;
+}
+
+.card-pie {
+  width: 55px;
+  height: 55px;
+  right: -20px;
+  bottom: 10px;
+}
+
+.pie-mock {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 6px solid #e2e8f0;
+  border-top-color: #3b82f6;
+  border-right-color: #3b82f6;
+  transform: rotate(45deg);
+}
+
+.card-text-bubble {
+  width: 150px;
+  height: 70px;
+  right: -50px;
+  top: 100px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 14px;
+  gap: 8px;
+}
+
+.line-mock {
+  height: 6px;
+  background: #e2e8f0;
+  border-radius: 4px;
+}
+.line-mock.long {
+  width: 90px;
+}
+.line-mock.short {
+  width: 50px;
+}
+
+.check-mock {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 18px;
+  height: 18px;
+  background: #10b981;
+  color: white;
+  font-size: 10px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsif untuk Mobile */
+@media (max-width: 991px) {
+  .kms-hero-container {
+    flex-direction: column;
+    text-align: center;
+    padding-top: 40px;
+  }
+  .kms-search-box {
+    margin: 0 auto 24px auto;
+  }
+  .kms-popular-tags {
+    justify-content: center;
+  }
+  .kms-hero-right-visual {
+    margin-top: 40px;
+    width: 100%;
+  }
+}
+.kms-hero {
+  /* Latar belakang putih dengan gradasi biru sangat tipis di pojok kanan atas */
+  background: radial-gradient(circle at 90% 10%, #eff6ff 0%, #ffffff 60%);
+  padding: 100px 0;
+  overflow: hidden;
+  /* Menerapkan font Inter yang sama persis */
+  font-family: "Inter", sans-serif;
+  display: flex;
+  align-items: center;
+}
+
+.kms-hero-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  gap: 30px;
+}
+
+/* Sisi Kiri - Area Teks */
+.kms-hero-left {
+  flex: 1;
+  max-width: 540px;
+  text-align: left;
+}
+
+.kms-hero-left .hero-badge {
+  background-color: #f0f7ff;
+  color: #3b82f6;
+  padding: 7px 18px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  display: inline-block;
+  margin-bottom: 24px;
+}
+
+/* Judul: Penyesuaian Font Inter Semibold, rapat, dan tebal */
+.kms-title {
+  font-size: 44px;
+  font-weight: 800; /* Extra Bold untuk kemiripan maksimal */
+  line-height: 1.25;
+  color: #111827; /* Abu-abu sangat gelap, hampir hitam */
+  margin-bottom: 20px;
+  letter-spacing: -0.03em; /* Kunci kerapatan font seperti di gambar */
+}
+
+/* Kunci warna biru spesifik seperti di gambar */
+.kms-title-blue {
+  display: block;
+  color: #2563eb;
+  margin-top: 5px;
+}
+
+.kms-desc {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #6b7280; /* Abu-abu sedang */
+  margin-bottom: 40px;
+  max-width: 480px;
+}
+
+/* Tag Populer Layout Jauh Lebih Rapi */
+.kms-popular-tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.tag-label {
+  color: #6b7280;
+  font-weight: 500;
+  margin-right: 6px;
+}
+
+.tag-item {
+  background-color: #f3f4f6;
+  color: #4b5563;
+  padding: 7px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 500;
+}
+
+.tag-item:hover {
+  background-color: #e5e7eb;
+  color: #111827;
+}
+
+/* Sisi Kanan - Ilustrasi Kontainer */
+.kms-hero-right-visual {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 380px;
+}
+
+.visual-bg-glow {
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  background: radial-gradient(
+    circle,
+    rgba(219, 234, 254, 0.7) 0%,
+    rgba(255, 255, 255, 0) 70%
+  );
+  z-index: 1;
+}
+
+.main-window-card {
+  position: relative;
+  width: 400px;
+  height: 300px;
+  background: #ffffff;
+  border-radius: 20px;
+  /* Bayangan lembut kebiruan seperti di gambar */
+  box-shadow: 0 25px 50px -12px rgba(37, 99, 235, 0.08),
+    0 0 0 1px rgba(0, 0, 0, 0.01);
+  z-index: 2;
+  padding: 20px;
+}
+
+/* Mockup UI Elements */
+.window-dots {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.window-dots .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #d1d5db;
+}
+
+.window-sidebar-mock {
+  width: 65px;
+  height: 140px;
+  background: #f9fafb;
+  border-radius: 8px;
+  position: absolute;
+  left: 20px;
+}
+
+.window-search-mock {
+  width: 200px;
+  height: 20px;
+  background: #f3f4f6;
+  border-radius: 12px;
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+}
+
+/* Menambahkan garis teks palsu di dalam search box palsu */
+.window-search-mock::after {
+  content: "";
+  width: 120px;
+  height: 5px;
+  background: #e5e7eb;
+  border-radius: 10px;
+}
+
+/* Folder Grafik */
+.center-folder-icon {
+  position: absolute;
+  top: 52%;
+  left: 55%;
+  transform: translate(-50%, -40%);
+  width: 140px;
+  height: 100px;
+}
+
+.folder-back {
+  width: 100%;
+  height: 100%;
+  background: #3b82f6; /* Warna biru cerah utama */
+  border-radius: 14px;
+  position: absolute;
+  bottom: 0;
+  box-shadow: 0 15px 30px rgba(59, 130, 246, 0.3);
+}
+
+.folder-back::before {
+  content: "";
+  width: 50px;
+  height: 18px;
+  background: #3b82f6;
+  position: absolute;
+  top: -9px;
+  left: 0;
+  border-radius: 8px 8px 0 0;
+}
+
+.folder-paper {
+  width: 110px;
+  height: 85px;
+  background: #ffffff;
+  position: absolute;
+  bottom: 12px;
+  left: 15px;
+  border-radius: 8px;
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.05);
+}
+
+.folder-front {
+  width: 100%;
+  height: 88px;
+  background: #1d4ed8; /* Biru yang lebih tua di bagian depan */
+  position: absolute;
+  bottom: 0;
+  border-radius: 0 0 14px 14px;
+  clip-path: polygon(0 15%, 100% 0, 100% 100%, 0 100%);
+}
+
+/* Floating Cards - Penempatan presisi */
+.floating-ui-card {
+  position: absolute;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.07);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+}
+
+.card-chart {
+  width: 50px;
+  height: 50px;
+  left: -15px; /* Sedikit keluar dari jendela utama */
+  top: 90px;
+  display: flex;
+  gap: 3px;
+  align-items: flex-end;
+  padding: 10px;
+}
+
+.bar-mock {
+  width: 7px;
+  height: 15px;
+  background: #3b82f6;
+  border-radius: 2px;
+}
+.bar-mock.tall {
+  height: 28px;
+}
+
+.card-doc {
+  width: 48px;
+  height: 48px;
+  left: 30px;
+  bottom: -15px; /* Mengambang di bawah */
+}
+.mock-doc-icon {
+  color: #3b82f6;
+  font-size: 20px;
+}
+
+.card-pie {
+  width: 60px;
+  height: 60px;
+  right: -10px;
+  bottom: 25px;
+}
+
+.pie-mock {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 7px solid #e5e7eb;
+  border-top-color: #3b82f6;
+  border-right-color: #3b82f6;
+  transform: rotate(45deg);
+}
+
+.card-text-bubble {
+  width: 160px;
+  height: 75px;
+  right: -30px;
+  top: 100px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 15px;
+  gap: 7px;
+}
+
+.line-mock {
+  height: 6px;
+  background: #e5e7eb;
+  border-radius: 4px;
+}
+.line-mock.long {
+  width: 100px;
+}
+.line-mock.short {
+  width: 60px;
+}
+
+.check-mock {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 18px;
+  height: 18px;
+  background: #10b981;
+  color: white;
+  font-size: 10px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* Sisi Kiri - Diperlebar agar teks memiliki ruang memanjang ke kanan */
+.kms-hero-left {
+  flex: 1.4; /* Menaikkan flex dari 1 menjadi 1.4 */
+  max-width: 680px; /* Diperlebar dari 540px ke 680px */
+  text-align: left;
+}
+
+/* Judul - Ukuran font dikecilkan sedikit dan dikunci agar pas 2 baris */
+.kms-title {
+  font-size: 25px; /* Dikecilkan dari 44px ke 34px agar pas */
+  font-weight: 400;
+  line-height: 1;
+  color: #111827;
+  margin-bottom: 20px;
+  letter-spacing: -0.02em;
+  word-break: keep-all; /* Mencegah kata terpotong paksa di tengah huruf */
+}
+
+/* Memastikan baris kedua turun dengan rapi pada teks biru */
+.kms-title-blue {
+  display: block; /* Mengunci kalimat biru agar seragam di baris kedua */
+  color: #2563eb;
+  margin-top: 2, 5px;
+}
+
+/* Deskripsi di bawah judul */
+.kms-desc {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #6b7280;
+  margin-bottom: 35px;
+  max-width: 560px; /* Disesuaikan dengan lebar judul baru */
+}
+/* ================= IMPORT GOOGLE FONT INTER ================= */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+/* ================= KMS HERO SECTION ================= */
+.kms-hero {
+  background: radial-gradient(circle at 90% 10%, #eff6ff 0%, #ffffff 65%);
+  padding: 90px 0;
+  overflow: hidden;
+  font-family: "Inter", sans-serif;
+  display: flex;
+  align-items: center;
+}
+
+.kms-hero-container {
+  max-width: 1240px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  gap: 40px;
+}
+
+/* Sisi Kiri - Area Teks Diperlebar Luas */
+.kms-hero-left {
+  flex: 1.4;
+  max-width: 680px;
+  text-align: left;
+}
+
+.kms-hero-left .hero-badge {
+  background-color: #f0f7ff;
+  color: #3b82f6;
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  display: inline-block;
+  margin-bottom: 24px;
+}
+
+/* Judul Sesuai Keinginan: Ukuran Font Pas 34px & Rapat */
+.kms-title {
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.3;
+  color: #111827;
+  margin-bottom: 20px;
+  letter-spacing: -0.02em;
+  word-break: keep-all;
+}
+
+/* Mengunci Kalimat Biru di Baris Kedua */
+.kms-title-blue {
+  display: block;
+  color: #2563eb;
+  margin-top: 4px;
+}
+
+.kms-desc {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #6b7280;
+  margin-bottom: 35px;
+  max-width: 560px;
+}
+
+/* Tag Populer */
+.kms-popular-tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.tag-label {
+  color: #6b7280;
+  font-weight: 500;
+  margin-right: 6px;
+}
+
+.tag-item {
+  background-color: #f3f4f6;
+  color: #4b5563;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 500;
+}
+
+.tag-item:hover {
+  background-color: #2563eb;
+  color: white;
+}
+
+/* Sisi Kanan - Ilustrasi Grafis Jendela & Folder */
+.kms-hero-right-visual {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 380px;
+  min-width: 360px;
+}
+
+.visual-bg-glow {
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  background: radial-gradient(
+    circle,
+    rgba(219, 234, 254, 0.6) 0%,
+    rgba(255, 255, 255, 0) 70%
+  );
+  z-index: 1;
+}
+
+.main-window-card {
+  position: relative;
+  width: 100%;
+  max-width: 390px;
+  height: 290px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 25px 50px -12px rgba(37, 99, 235, 0.08),
+    0 0 0 1px rgba(0, 0, 0, 0.01);
+  z-index: 2;
+  padding: 20px;
+}
+
+.window-dots {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+.window-dots .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #d1d5db;
+}
+.window-sidebar-mock {
+  width: 65px;
+  height: 130px;
+  background: #f9fafb;
+  border-radius: 8px;
+  position: absolute;
+  left: 20px;
+}
+.window-search-mock {
+  width: 190px;
+  height: 20px;
+  background: #f3f4f6;
+  border-radius: 12px;
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+}
+.window-search-mock::after {
+  content: "";
+  width: 110px;
+  height: 5px;
+  background: #e5e7eb;
+  border-radius: 10px;
+}
+
+/* Ilustrasi Folder Utama */
+.center-folder-icon {
+  position: absolute;
+  top: 52%;
+  left: 55%;
+  transform: translate(-50%, -40%);
+  width: 130px;
+  height: 95px;
+}
+.folder-back {
+  width: 100%;
+  height: 100%;
+  background: #3b82f6;
+  border-radius: 14px;
+  position: absolute;
+  bottom: 0;
+  box-shadow: 0 15px 30px rgba(59, 130, 246, 0.25);
+}
+.folder-back::before {
+  content: "";
+  width: 45px;
+  height: 16px;
+  background: #3b82f6;
+  position: absolute;
+  top: -8px;
+  left: 0;
+  border-radius: 7px 7px 0 0;
+}
+.folder-paper {
+  width: 102px;
+  height: 80px;
+  background: #ffffff;
+  position: absolute;
+  bottom: 12px;
+  left: 14px;
+  border-radius: 7px;
+}
+.folder-front {
+  width: 100%;
+  height: 84px;
+  background: #1d4ed8;
+  position: absolute;
+  bottom: 0;
+  border-radius: 0 0 14px 14px;
+  clip-path: polygon(0 15%, 100% 0, 100% 100%, 0 100%);
+}
+
+/* Elemen Kartu Melayang di Sekitar Folder */
+.floating-ui-card {
+  position: absolute;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+}
+.card-chart {
+  width: 48px;
+  height: 48px;
+  left: -15px;
+  top: 90px;
+  display: flex;
+  gap: 3px;
+  align-items: flex-end;
+  padding: 10px;
+}
+.bar-mock {
+  width: 6px;
+  height: 15px;
+  background: #3b82f6;
+  border-radius: 2px;
+}
+.bar-mock.tall {
+  height: 26px;
+}
+.card-doc {
+  width: 46px;
+  height: 46px;
+  left: 30px;
+  bottom: -15px;
+}
+.mock-doc-icon {
+  color: #3b82f6;
+  font-size: 18px;
+}
+.card-pie {
+  width: 55px;
+  height: 55px;
+  right: -10px;
+  bottom: 25px;
+}
+.pie-mock {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 6px solid #e5e7eb;
+  border-top-color: #3b82f6;
+  border-right-color: #3b82f6;
+  transform: rotate(45deg);
+}
+.card-text-bubble {
+  width: 150px;
+  height: 70px;
+  right: -25px;
+  top: 100px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 14px;
+  gap: 6px;
+}
+.line-mock {
+  height: 5px;
+  background: #e5e7eb;
+  border-radius: 4px;
+}
+.line-mock.long {
+  width: 90px;
+}
+.line-mock.short {
+  width: 50px;
+}
+.check-mock {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 18px;
+  height: 18px;
+  background: #10b981;
+  color: white;
+  font-size: 10px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ================= MEDIA QUERIES RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .kms-hero-container {
+    padding: 0 24px;
+  }
+  .kms-title {
+    font-size: 30px;
+  }
+  .main-window-card {
+    transform: scale(0.9);
+  }
+}
+
+@media (max-width: 768px) {
+  .kms-hero {
+    padding: 60px 0;
+  }
+  .kms-hero-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+  .kms-hero-left {
+    align-items: center;
+  }
+  .kms-title {
+    font-size: 32px;
+  }
+  .kms-popular-tags {
+    justify-content: center;
+  }
+  .main-window-card {
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 480px) {
+  .kms-title {
+    font-size: 26px;
+  }
+  .main-window-card {
+    max-width: 300px;
+    height: 220px;
+  }
+  .center-folder-icon {
+    width: 90px;
+    height: 65px;
+  }
+  .folder-front {
+    height: 55px;
+  }
+  .card-text-bubble {
+    display: none;
+  }
+}
+/* ==========================================================================
+   PERBAIKAN TOTAL HERO LANDING PAGE (PERSIS GAMBAR REFERENSI)
+   ========================================================================== */
+
+.kms-hero {
+  background: radial-gradient(
+    circle at 88% 12%,
+    #eff5ff 0%,
+    #ffffff 65%
+  ) !important;
+  padding: 100px 0 !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  width: 100% !important;
+}
+
+.kms-hero-container {
+  max-width: 1240px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 0 40px !important;
+  gap: 50px !important;
+}
+
+/* Bagian Kiri: Tata Letak Konten */
+.kms-hero-left {
+  flex: 1.4 !important;
+  max-width: 650px !important;
+  text-align: left !important;
+}
+
+/* Judul Persis Gambar: 2 Baris Sempurna */
+.kms-title {
+  font-family: "Inter", sans-serif !important;
+  font-size: 52px !important;
+  font-weight: 800 !important;
+  line-height: 1.15 !important;
+  color: #0f172a !important;
+  margin-bottom: 24px !important;
+  letter-spacing: -0.03em !important;
+}
+
+.kms-title-blue {
+  display: block !important;
+  color: #0052ff !important;
+  margin-top: 4px !important;
+}
+
+.kms-desc {
+  font-family: "Inter", sans-serif !important;
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+  color: #64748b !important;
+  margin-bottom: 40px !important;
+  max-width: 520px !important;
+}
+
+/* Search Bar Komponen Baru */
+.kms-search-bar-wrapper {
+  display: flex !important;
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 14px !important;
+  padding: 6px !important;
+  max-width: 540px !important;
+  width: 100% !important;
+  box-shadow: 0 10px 30px -5px rgba(0, 82, 255, 0.06),
+    0 4px 12px -3px rgba(0, 82, 255, 0.03) !important;
+  margin-bottom: 24px !important;
+}
+
+.kms-search-input-group {
+  display: flex !important;
+  align-items: center !important;
+  flex: 1 !important;
+  padding-left: 16px !important;
+}
+
+.kms-search-inside-icon {
+  color: #94a3b8 !important;
+  margin-right: 12px !important;
+  font-size: 16px !important;
+}
+
+.kms-search-input-group input {
+  width: 100% !important;
+  border: none !important;
+  outline: none !important;
+  font-size: 14px !important;
+  color: #334155 !important;
+  background: transparent !important;
+}
+
+.kms-search-input-group input::placeholder {
+  color: #94a3b8 !important;
+}
+
+.kms-search-submit-btn {
+  background-color: #0052ff !important;
+  color: #ffffff !important;
+  border: none !important;
+  padding: 12px 28px !important;
+  border-radius: 10px !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: background-color 0.2s ease !important;
+}
+
+.kms-search-submit-btn:hover {
+  background-color: #003dd6 !important;
+}
+
+/* Bagian Tag Popular pencarian */
+.kms-popular-tags {
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 10px !important;
+  font-size: 13px !important;
+}
+
+.kms-popular-tags .tag-label {
+  color: #64748b !important;
+  font-weight: 500 !important;
+}
+
+.kms-popular-tags .tag-item {
+  background-color: #eef2f6 !important;
+  color: #64748b !important;
+  padding: 5px 14px !important;
+  border-radius: 20px !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+}
+
+.kms-popular-tags .tag-item:hover {
+  background-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+/* Sisi Kanan: Grafis Murni Tanpa Tag Image (100% Kebal Melar) */
+.kms-hero-right-visual {
+  flex: 1 !important;
+  position: relative !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  min-height: 380px !important;
+  max-width: 440px !important;
+}
+
+.visual-bg-glow {
+  position: absolute !important;
+  width: 420px !important;
+  height: 420px !important;
+  background: radial-gradient(
+    circle,
+    rgba(59, 130, 246, 0.16) 0%,
+    transparent 70%
+  ) !important;
+  z-index: 1 !important;
+}
+
+.main-window-card {
+  position: relative !important;
+  width: 400px !important;
+  height: 295px !important;
+  background: #ffffff !important;
+  border-radius: 24px !important;
+  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.05) !important;
+  border: 1px solid #f1f5f9 !important;
+  z-index: 2 !important;
+  padding: 20px !important;
+}
+
+.window-dots {
+  display: flex !important;
+  gap: 6px !important;
+  margin-bottom: 20px !important;
+}
+.window-dots .dot {
+  width: 6px !important;
+  height: 6px !important;
+  border-radius: 50% !important;
+  background-color: #cbd5e1 !important;
+}
+.window-sidebar-mock {
+  width: 65px !important;
+  height: 130px !important;
+  background: #f8fafc !important;
+  border-radius: 8px !important;
+  position: absolute !important;
+  left: 20px !important;
+}
+.window-search-mock {
+  width: 190px !important;
+  height: 20px !important;
+  background: #f3f4f6 !important;
+  border-radius: 12px !important;
+  position: absolute !important;
+  right: 20px !important;
+  top: 20px !important;
+}
+
+/* Komponen Folder Utama */
+.center-folder-icon {
+  position: absolute !important;
+  top: 52% !important;
+  left: 55% !important;
+  transform: translate(-50%, -45%) !important;
+  width: 135px !important;
+  height: 100px !important;
+}
+.folder-back {
+  width: 100% !important;
+  height: 100% !important;
+  background: #3b82f6 !important;
+  border-radius: 14px !important;
+  position: absolute !important;
+  bottom: 0 !important;
+  box-shadow: 0 15px 30px rgba(59, 130, 246, 0.2) !important;
+}
+.folder-back::before {
+  content: "" !important;
+  width: 45px !important;
+  height: 14px !important;
+  background: #3b82f6 !important;
+  position: absolute !important;
+  top: -6px !important;
+  left: 0 !important;
+  border-radius: 7px 7px 0 0 !important;
+}
+.folder-paper {
+  width: 106px !important;
+  height: 80px !important;
+  background: #ffffff !important;
+  position: absolute !important;
+  bottom: 12px !important;
+  left: 14px !important;
+  border-radius: 7px !important;
+}
+.folder-front {
+  width: 100% !important;
+  height: 82px !important;
+  background: #1d4ed8 !important;
+  position: absolute !important;
+  bottom: 0 !important;
+  border-radius: 0 0 14px 14px !important;
+  clip-path: polygon(0 15%, 100% 0, 100% 100%, 0 100__) !important;
+}
+
+/* Kartu-Kartu Mengambang */
+.floating-ui-card {
+  position: absolute !important;
+  background: white !important;
+  border-radius: 12px !important;
+  box-shadow: 0 12px 30px -5px rgba(0, 0, 0, 0.06) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  z-index: 3 !important;
+}
+.card-chart {
+  width: 48px !important;
+  height: 48px !important;
+  left: -16px !important;
+  top: 85px !important;
+  display: flex !important;
+  gap: 3px !important;
+  align-items: flex-end !important;
+  padding: 10px !important;
+}
+.bar-mock {
+  width: 6px !important;
+  height: 14px !important;
+  background: #3b82f6 !important;
+  border-radius: 2px !important;
+}
+.bar-mock.tall {
+  height: 24px !important;
+}
+.card-doc {
+  width: 44px !important;
+  height: 44px !important;
+  left: 24px !important;
+  bottom: -16px !important;
+}
+.mock-doc-icon {
+  color: #3b82f6 !important;
+  font-size: 18px !important;
+}
+.card-pie {
+  width: 52px !important;
+  height: 52px !important;
+  right: -12px !important;
+  bottom: 24px !important;
+}
+.pie-mock {
+  width: 30px !important;
+  height: 30px !important;
+  border-radius: 50% !important;
+  border: 5px solid #e2e8f0 !important;
+  border-top-color: #3b82f6 !important;
+  border-right-color: #3b82f6 !important;
+  transform: rotate(45deg) !important;
+}
+.card-text-bubble {
+  width: 145px !important;
+  height: 68px !important;
+  right: -30px !important;
+  top: 95px !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  padding: 12px !important;
+  gap: 6px !important;
+}
+.line-mock {
+  height: 5px !important;
+  background: #e2e8f0 !important;
+  border-radius: 4px !important;
+}
+.line-mock.long {
+  width: 90px !important;
+}
+.line-mock.short {
+  width: 45px !important;
+}
+.check-mock {
+  position: absolute !important;
+  right: 10px !important;
+  bottom: 10px !important;
+  width: 16px !important;
+  height: 16px !important;
+  background: #10b981 !important;
+  color: white !important;
+  font-size: 9px !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Responsif untuk Gadget/Layar Kecil */
+@media (max-width: 991px) {
+  .kms-hero-container {
+    flex-direction: column !important;
+    text-align: center !important;
+  }
+  .kms-hero-left {
+    align-items: center !important;
+  }
+  .kms-search-bar-wrapper {
+    margin: 0 auto 24px auto !important;
+  }
+  .kms-popular-tags {
+    justify-content: center !important;
+  }
+  .kms-hero-right-visual {
+    margin-top: 40px !important;
+    width: 100% !important;
+  }
+}
+/* ==========================================================================
+   PERBAIKAN KESEJAJARAN VERTIKAL DENGAN LOGO HEADER
+   ========================================================================== */
+
+.kms-hero {
+  background: radial-gradient(
+    circle at 88% 12%,
+    #eff5ff 0%,
+    #ffffff 65%
+  ) !important;
+  padding: 100px 0 !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  width: 100% !important;
+}
+
+.kms-hero-container {
+  /* KUNCI UTAMA: Samakan max-width dan padding ini dengan milik kontainer navbar Anda */
+  max-width: 1200px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  /* Membuat sisi kiri mentok kiri, dan sisi kanan mentok kanan */
+  justify-content: space-between !important;
+  padding: 0 24px !important; /* Gunakan nilai padding yang sama dengan navbar Anda (biasanya 24px atau 32px) */
+  gap: 40px !important;
+}
+
+.kms-hero-left {
+  flex: 1 !important;
+  max-width: 540px !important;
+  text-align: left !important;
+  /* Menghilangkan semua ganjalan padding atau margin bawaan di sisi kiri teks */
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+.kms-title {
+  font-family: "Inter", sans-serif !important;
+  font-size: 52px !important;
+  font-weight: 800 !important;
+  line-height: 1.15 !important;
+  color: #0f172a !important;
+  margin-bottom: 24px !important;
+  letter-spacing: -0.03em !important;
+  /* Memastikan teks h1 menempel rata kiri */
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+.kms-hero-right-visual {
+  flex: 1 !important;
+  display: flex !important;
+  /* Memaksa elemen grafis folder murni bergeser ke ujung kanan, sejajar batas kanan navbar */
+  justify-content: flex-end !important;
+  max-width: 440px !important;
+  min-height: 380px !important;
+}
+/* ==========================================================================
+   PERBAIKAN SCALE FONT AGAR TETAP KONSISTEN 2 BARIS
+   ========================================================================== */
+
+.kms-hero-left {
+  flex: 1.4 !important;
+  max-width: 620px !important; /* Diperlebar dari 540px agar kalimat tidak tercekik turun */
+  text-align: left !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+.kms-title {
+  font-family: "Inter", sans-serif !important;
+  /* Dikecilkan sedikit dari 52px ke 42px agar muat dalam batas kontainer layar Anda */
+  font-size: 42px !important;
+  font-weight: 800 !important;
+  line-height: 1.25 !important;
+  color: #0f172a !important;
+  margin-bottom: 24px !important;
+  letter-spacing: -0.02em !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+  word-break: keep-all; /* Memastikan kata tidak patah di tengah huruf */
+}
+
+.kms-title-blue {
+  display: block !important; /* Mengunci kata "Perusahaan." mutlak di baris kedua */
+  color: #0052ff !important;
+  margin-top: 4px !important;
+}
+/* ==========================================================================
+   PERBAIKAN SCALE SATU BARIS & ALIGNMENT LOGO NAVBAR (ANTI-OVERWRITE)
+   ========================================================================== */
+
+.kms-hero {
+  background: radial-gradient(
+    circle at 88% 12%,
+    #eff5ff 0%,
+    var(--bg-primary, #ffffff) 65%
+  ) !important;
+  padding: 100px 0 !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  width: 100% !important;
+}
+
+.kms-hero-container {
+  max-width: 1400px !important; /* Lebar container maksimum sejajar navbar area */
+  width: 100% !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 0 80px !important; /* Padding 80px mengunci posisi pas lurus dengan logo atas */
+  gap: 40px !important;
+}
+
+.kms-hero-left {
+  flex: 1.6 !important;
+  max-width: 750px !important;
+  text-align: left !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+/* Judul: Dipaksa Satu Baris Penuh (display: inline & white-space: nowrap) */
+.kms-title {
+  font-family: "Inter", sans-serif !important;
+  font-size: 38px !important; /* Ukuran proporsional desktop agar muat horizontal */
+  font-weight: 800 !important;
+  line-height: 1.3 !important;
+  color: #111827 !important;
+  margin-bottom: 24px !important;
+  letter-spacing: -0.02em !important;
+  white-space: nowrap !important; /* Mencegah kata patah ke baris baru */
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+.kms-title-blue {
+  display: inline !important; /* Menyatu dalam baris tunggal */
+  color: #0052ff !important;
+  margin-left: 10px !important;
+}
+
+.kms-desc {
+  font-family: "Inter", sans-serif !important;
+  font-size: 15px !important;
+  line-height: 1.75 !important;
+  color: #64748b !important;
+  margin-bottom: 40px !important;
+  max-width: 560px !important;
+}
+
+/* Kotak Pencarian */
+.kms-search-bar-wrapper {
+  display: flex !important;
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 14px !important;
+  padding: 6px !important;
+  max-width: 520px !important;
+  width: 100% !important;
+  box-shadow: 0 10px 30px -5px rgba(0, 82, 255, 0.06) !important;
+  margin-bottom: 24px !important;
+}
+
+.kms-search-input-group {
+  display: flex !important;
+  align-items: center !important;
+  flex: 1 !important;
+  padding-left: 14px !important;
+}
+
+.kms-search-inside-icon {
+  color: #94a3b8 !important;
+  margin-right: 10px !important;
+}
+
+.kms-search-input-group input {
+  width: 100% !important;
+  border: none !important;
+  outline: none !important;
+  font-size: 14px !important;
+  color: #334155 !important;
+  background: transparent !important;
+}
+
+.kms-search-submit-btn {
+  background-color: #0052ff !important;
+  color: #ffffff !important;
+  border: none !important;
+  padding: 12px 26px !important;
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+/* Tag Bawah Search */
+.kms-popular-tags {
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 10px !important;
+  font-size: 13px !important;
+}
+
+.kms-popular-tags .tag-label {
+  color: #64748b !important;
+  font-weight: 500;
+}
+.kms-popular-tags .tag-item {
+  background-color: #eef2f6 !important;
+  color: #64748b !important;
+  padding: 5px 14px !important;
+  border-radius: 20px !important;
+  cursor: pointer !important;
+}
+.kms-popular-tags .tag-item:hover {
+  background-color: #2563eb !important;
+  color: #ffffff !important;
+}
+
+/* Sisi Kanan Ilustrasi */
+.kms-hero-right-visual {
+  flex: 1 !important;
+  display: flex !important;
+  justify-content: flex-end !important; /* Menjaga ilustrasi rapat kanan */
+  max-width: 440px !important;
+  min-height: 380px !important;
+}
+
+/* Reset Aturan Duplikat Lama di Media Queries */
+@media (max-width: 991px) {
+  .kms-title {
+    white-space: normal !important; /* Izinkan teks melipat otomatis saat di layar HP/Tablet */
+    font-size: 32px !important;
+  }
+}
+/* ==========================================================================
+   PERBAIKAN SCALE FONT AGAR TETAP KONSISTEN 2 BARIS
+   ========================================================================== */
+
+.kms-hero-left {
+  flex: 1.4 !important;
+  max-width: 620px !important; /* Diperlebar dari 540px agar kalimat tidak tercekik turun */
+  text-align: left !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+.kms-title {
+  font-family: "Inter", sans-serif !important;
+  /* Dikecilkan sedikit dari 52px ke 42px agar muat dalam batas kontainer layar Anda */
+  font-size: 42px !important;
+  font-weight: 800 !important;
+  line-height: 1.25 !important;
+  color: #0f172a !important;
+  margin-bottom: 24px !important;
+  letter-spacing: -0.02em !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+  word-break: keep-all; /* Memastikan kata tidak patah di tengah huruf */
+}
+
+.kms-title-blue {
+  display: block !important; /* Mengunci kata "Perusahaan." mutlak di baris kedua */
+  color: #0052ff !important;
+  margin-top: 4px !important;
+}
+/* ==========================================================================
+   PERBAIKAN TOTAL HERO (PEMBERSIH CRASH & PERATA KIRI-KANAN)
+   ========================================================================== */
+
+.kms-hero {
+  background: radial-gradient(
+    circle at 88% 12%,
+    #eff5ff 0%,
+    #ffffff 65%
+  ) !important;
+  padding: 100px 0 !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.kms-hero-container {
+  /* KUNCI UTAMA: Nilai ini harus sama persis dengan kontainer navbar agar sejajar logo */
+  max-width: 1200px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  /* Membuat sisi kiri mentok kiri, dan sisi kanan mentok kanan */
+  justify-content: space-between !important;
+  padding: 0 24px !important; /* Nilai padding dalam yang disamakan dengan navbar Anda */
+  gap: 40px !important;
+}
+
+/* Sisi Kiri: Atur porsi ruang lebih luas agar teks tidak melipat */
+.kms-hero-left {
+  flex: 1.5 !important;
+  max-width: 650px !important;
+  text-align: left !important;
+  /* Menghilangkan semua ganjalan padding atau margin bawaan di sisi kiri teks */
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+/* Judul Persis Gambar: 2 Baris Sempurna */
+.kms-title {
+  font-family: "Inter", sans-serif !important;
+  font-size: 52px !important;
+  font-weight: 800 !important;
+  line-height: 1.15 !important;
+  color: #0f172a !important;
+  margin-bottom: 24px !important;
+  letter-spacing: -0.03em !important;
+}
+
+.kms-title-blue {
+  display: block !important;
+  color: #0052ff !important;
+  margin-top: 4px !important;
+}
+
+.kms-desc {
+  font-family: "Inter", sans-serif !important;
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+  color: #64748b !important;
+  margin-bottom: 40px !important;
+  max-width: 520px !important;
+}
+
+/* Kotak Pencarian */
+.kms-search-bar-wrapper {
+  display: flex !important;
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 14px !important;
+  padding: 6px !important;
+  max-width: 540px !important;
+  width: 100% !important;
+  box-shadow: 0 10px 30px -5px rgba(0, 82, 255, 0.06),
+    0 4px 12px -3px rgba(0, 82, 255, 0.03) !important;
+  margin-bottom: 24px !important;
+}
+
+.kms-search-input-group {
+  display: flex !important;
+  align-items: center !important;
+  flex: 1 !important;
+  padding-left: 16px !important;
+}
+
+.kms-search-inside-icon {
+  color: #94a3b8 !important;
+  margin-right: 12px !important;
+}
+
+.kms-search-input-group input {
+  width: 100% !important;
+  border: none !important;
+  outline: none !important;
+  font-size: 14px !important;
+  color: #334155 !important;
+  background: transparent !important;
+}
+
+.kms-search-submit-btn {
+  background-color: #0052ff !important;
+  color: #ffffff !important;
+  border: none !important;
+  padding: 12px 28px !important;
+  border-radius: 10px !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: background-color 0.2s ease !important;
+}
+
+.kms-search-submit-btn:hover {
+  background-color: #003dd6 !important;
+}
+
+/* Popular Tags */
+.kms-popular-tags {
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 10px !important;
+  font-size: 13px !important;
+}
+
+.kms-popular-tags .tag-label {
+  color: #64748b !important;
+  font-weight: 500 !important;
+}
+
+.kms-popular-tags .tag-item {
+  background-color: #eef2f6 !important;
+  color: #64748b !important;
+  padding: 5px 14px !important;
+  border-radius: 20px !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+}
+
+.kms-popular-tags .tag-item:hover {
+  background-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+/* Sisi Kanan Ilustrasi */
+.kms-hero-right-visual {
+  flex: 1 !important;
+  display: flex !important;
+  /* Memaksa elemen grafis folder murni bergeser ke ujung kanan */
+  justify-content: flex-end !important;
+  max-width: 440px !important;
+  min-height: 380px !important;
+}
+
+.visual-bg-glow {
+  position: absolute !important;
+  width: 420px !important;
+  height: 420px !important;
+  background: radial-gradient(
+    circle,
+    rgba(59, 130, 246, 0.16) 0%,
+    transparent 70%
+  ) !important;
+  z-index: 1 !important;
+}
+
+.main-window-card {
+  position: relative !important;
+  width: 400px !important;
+  height: 295px !important;
+  background: #ffffff !important;
+  border-radius: 24px !important;
+  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.05) !important;
+  border: 1px solid #f1f5f9 !important;
+  z-index: 2 !important;
+  padding: 20px !important;
+}
+
+/* Sub-komponen visual lainnya */
+.window-dots {
+  display: flex !important;
+  gap: 6px !important;
+  margin-bottom: 20px !important;
+}
+.window-dots .dot {
+  width: 6px !important;
+  height: 6px !important;
+  border-radius: 50% !important;
+  background-color: #cbd5e1 !important;
+}
+.window-sidebar-mock {
+  width: 65px !important;
+  height: 130px !important;
+  background: #f8fafc !important;
+  border-radius: 8px !important;
+  position: absolute !important;
+  left: 20px !important;
+}
+.window-search-mock {
+  width: 190px !important;
+  height: 20px !important;
+  background: #f3f4f6 !important;
+  border-radius: 12px !important;
+  position: absolute !important;
+  right: 20px !important;
+  top: 20px !important;
+}
+.center-folder-icon {
+  position: absolute !important;
+  top: 52% !important;
+  left: 55% !important;
+  transform: translate(-50%, -45%) !important;
+  width: 135px !important;
+  height: 100px !important;
+}
+.folder-back {
+  width: 100% !important;
+  height: 100% !important;
+  background: #3b82f6 !important;
+  border-radius: 14px !important;
+  position: absolute !important;
+  bottom: 0 !important;
+}
+.folder-front {
+  width: 100% !important;
+  height: 82px !important;
+  background: #1d4ed8 !important;
+  position: absolute !important;
+  bottom: 0 !important;
+  border-radius: 0 0 14px 14px !important;
+  clip-path: polygon(0 15%, 100% 0, 100% 100%, 0 100%) !important;
+}
+.floating-ui-card {
+  position: absolute !important;
+  background: white !important;
+  border-radius: 12px !important;
+  box-shadow: 0 12px 30px -5px rgba(0, 0, 0, 0.06) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  z-index: 3 !important;
+}
+.card-chart {
+  width: 48px !important;
+  height: 48px !important;
+  left: -16px !important;
+  top: 85px !important;
+  padding: 10px !important;
+}
+.card-text-bubble {
+  width: 145px !important;
+  height: 68px !important;
+  right: -30px !important;
+  top: 95px !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  padding: 12px !important;
+  gap: 6px !important;
+}
+
+/* Responsif Mobile */
+@media (max-width: 991px) {
+  .kms-hero-container {
+    flex-direction: column !important;
+    text-align: center !important;
+  }
+  .kms-hero-left {
+    align-items: center !important;
+  }
+}
+/* ==========================================================================
+   PERBAIKAN TOTAL: SATU BARIS MURNI & SEJAJAR LOGO HEADER
+   ========================================================================== */
+
+.kms-hero {
+  background: radial-gradient(
+    circle at 88% 12%,
+    #eff5ff 0%,
+    #ffffff 65%
+  ) !important;
+  padding: 80px 0 !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  width: 100% !important;
+}
+
+.kms-hero-container {
+  /* Menggunakan max-width standard agar sejajar tegak lurus dengan komponen navbar */
+  max-width: 1280px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  /* Jika logo di atas kurang ke kiri, turunkan padding ini ke 24px atau 16px */
+  padding: 0 32px !important;
+  gap: 20px !important;
+}
+
+.kms-hero-left {
+  flex: 1.8 !important; /* Memberikan ruang gerak horizontal yang sangat luas */
+  max-width: none !important; /* Menghilangkan sekat pembatas lebar teks */
+  text-align: left !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+.kms-title {
+  font-family: "Inter", sans-serif !important;
+  font-size: 15px !important; /* Dikecilkan ke 26px agar muat mutlak dalam 1 baris */
+  font-weight: 500 !important;
+  line-height: 1 !important;
+  color: #0f172a !important;
+  margin-bottom: 20px !important;
+  letter-spacing: -0.02em !important;
+
+  /* FORCE SATU BARIS HORIZONTAL */
+  white-space: nowrap !important;
+  display: block !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+/* Memastikan span di dalam title tidak membuat baris baru */
+.kms-title span {
+  display: inline !important;
+  white-space: nowrap !important;
+}
+
+.kms-desc {
+  font-family: "Inter", sans-serif !important;
+  font-size: 14px !important;
+  line-height: 1.6 !important;
+  color: #64748b !important;
+  margin-bottom: 32px !important;
+  max-width: 500px !important;
+}
+
+/* Menjaga visual kanan tetap mentok di ujung kanan layar */
+.kms-hero-right-visual {
+  flex: 1 !important;
+  display: flex !important;
+  justify-content: flex-end !important;
+  max-width: 400px !important;
+}
+/* ==========================================================================
+   PERBAIKAN HERO: SATU BARIS UTUH, ANTI-POTONG & SEJAJAR LOGO HEADER
+   ========================================================================== */
+
+.kms-hero {
+  background: radial-gradient(
+    circle at 88% 12%,
+    #eff5ff 0%,
+    #ffffff 65%
+  ) !important;
+  padding: 80px 0 !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  width: 100% !important;
+}
+
+.kms-hero-container {
+  /* Menggunakan batas lebar besar agar sejajar tegak lurus dengan container navbar */
+  max-width: 1400px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  /* KUNCI ALIGNMENT: Mengunci jarak luar kiri agar segaris vertikal dengan logo header */
+  padding: 0 80px !important;
+  gap: 40px !important;
+}
+
+.kms-hero-left {
+  flex: 1.6 !important;
+  max-width: none !important; /* Menghapus sekat lebar lama agar teks bisa memanjang bebas */
+  text-align: left !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+/* Judul Satu Baris Aman (Fluid Sizing) */
+.kms-title {
+  font-family: "Inter", sans-serif !important;
+  /* KUNCI ANTI-POTONG: Otomatis menyesuaikan diri berdasarkan resolusi lebar layar desktop */
+  font-size: calc(20px + 1.2vw) !important;
+  font-weight: 800 !important;
+  line-height: 1.2 !important;
+  color: #0f172a !important;
+  margin-bottom: 24px !important;
+  letter-spacing: -0.02em !important;
+
+  /* Menjaga teks tetap berjejer satu baris murni */
+  white-space: nowrap !important;
+  display: block !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+.kms-title-blue {
+  display: inline !important; /* Menyatukan kata murni ke samping */
+  color: #0052ff !important;
+  margin-left: 8px !important;
+}
+
+.kms-desc {
+  font-family: "Inter", sans-serif !important;
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+  color: #64748b !important;
+  margin-bottom: 40px !important;
+  max-width: 520px !important; /* Deskripsi dibatasi agar tidak melar terlalu panjang */
+}
+
+/* Kotak Pencarian Layout */
+.kms-search-bar-wrapper {
+  display: flex !important;
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 14px !important;
+  padding: 6px !important;
+  max-width: 480px !important;
+  width: 100% !important;
+  box-shadow: 0 10px 30px -5px rgba(0, 82, 255, 0.06) !important;
+  margin-bottom: 24px !important;
+}
+
+/* Sisi Kanan Ilustrasi (Tetap Terkunci Rapat di Kanan Luar) */
+.kms-hero-right-visual {
+  flex: 1 !important;
+  display: flex !important;
+  justify-content: flex-end !important;
+  max-width: 420px !important;
+  min-height: 380px !important;
+}
+
+/* Penyesuaian batas minimal saat layar ditarik sangat kecil */
+@media (max-width: 1100px) {
+  .kms-title {
+    font-size: 28px !important; /* Mengunci ukuran teks paling pas untuk laptop kecil */
+  }
+}
+
+@media (max-width: 991px) {
+  .kms-hero-container {
+    flex-direction: column !important;
+    text-align: center !important;
+    padding: 0 24px !important;
+  }
+  .kms-title {
+    white-space: normal !important; /* Kembalikan ke format normal khusus mobile agar tidak offscreen */
+    font-size: 32px !important;
+  }
+  .kms-search-bar-wrapper {
+    margin: 0 auto 24px auto !important;
+  }
+}
+/* ==========================================================================
+   PERBAIKAN MUTLAK: SATU BARIS, SEJAJAR LOGO HEADER (BASIS PERSENTASE)
+   ========================================================================== */
+
+.kms-hero {
+  background: radial-gradient(
+    circle at 88% 12%,
+    #eff5ff 0%,
+    #ffffff 65%
+  ) !important;
+  padding: 80px 0 !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  width: 100% !important;
+}
+
+.kms-hero-container {
+  max-width: 100% !important; /* Diubah ke 100% agar fleksibel mengikuti lebar browser */
+  width: 100% !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+
+  /* KUNCI UTAMA SEJAJAR: Menggunakan persentase (6%) persis seperti grid header/section Anda */
+  padding-left: 6% !important;
+  padding-right: 6% !important;
+  gap: 20px !important;
+}
+
+.kms-hero-left {
+  flex: 3.9 !important; /* Memberikan porsi ruang horizontal maksimal ke sisi kiri */
+  max-width: none !important; /* Menghapus sekat lebar agar teks bebas memanjang */
+  text-align: left !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+/* Judul Satu Baris Tanpa Potong */
+.kms-title {
+  font-family: "Inter", sans-serif !important;
+  /* Menggunakan font size proporsional agar hemat ruang dan muat 1 baris di laptop */
+  font-size: 25px !important;
+  font-weight: 800 !important;
+  line-height: 1.2 !important;
+  color: #0f172a !important;
+  margin-bottom: 20px !important;
+  letter-spacing: -0.02em !important;
+
+  /* Memaksa teks mengunci dalam satu baris murni */
+  white-space: nowrap !important;
+  display: block !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+.kms-desc {
+  font-family: "Inter", sans-serif !important;
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+  color: #64748b !important;
+  margin-bottom: 40px !important;
+  max-width: 520px !important;
+}
+
+/* Search Bar Wrapper */
+.kms-search-bar-wrapper {
+  display: flex !important;
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 14px !important;
+  padding: 6px !important;
+  max-width: 480px !important;
+  width: 100% !important;
+  box-shadow: 0 10px 30px -5px rgba(0, 82, 255, 0.06) !important;
+  margin-bottom: 24px !important;
+}
+
+/* Sisi Kanan Ilustrasi */
+.kms-hero-right-visual {
+  flex: 1 !important;
+  display: flex !important;
+  justify-content: flex-end !important; /* Mengunci visual tetap menempel di dinding kanan */
+  max-width: 320px !important;
+  min-height: 300px !important;
+}
+
+/* Aturan Responsif Khusus Layar Tablet / HP */
+@media (max-width: 991px) {
+  .kms-hero-container {
+    flex-direction: column !important;
+    text-align: center !important;
+    padding-left: 4% !important;
+    padding-right: 4% !important;
+  }
+  .kms-title {
+    white-space: normal !important; /* Kembalikan ke normal di mobile agar tidak mentok layar */
+    font-size: 32px !important;
+  }
+  .kms-search-bar-wrapper {
+    margin: 0 auto 24px auto !important;
+  }
+}
+/* ==========================================================================
+   PERBAIKAN TOTAL: MENYELARASKAN JUDUL SEJAJAR VERTIKAL DENGAN LOGO NAVBAR
+   ========================================================================== */
+
+.kms-hero {
+  background: radial-gradient(
+    circle at 88% 12%,
+    #eff5ff 0%,
+    #ffffff 65%
+  ) !important;
+  padding: 85px 0 !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  width: 100% !important;
+}
+
+.kms-hero-left {
+  flex: 2.9 !important; /* Memberikan porsi bentangan horizontal yang luas bagi teks */
+  max-width: none !important;
+  text-align: left !important;
+  /* Pastikan tidak ada ganjalan padding bawaan di sisi dalam kiri teks */
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+.kms-title {
+  font-family: "Inter", sans-serif !important;
+  font-size: 20px !important; /* Ukuran font satu baris murni yang aman dan proporsional */
+  font-weight: 500 !important;
+  line-height: 1.2 !important;
+  color: #0f172a !important;
+  margin-bottom: 20px !important;
+  letter-spacing: -0.02em !important;
+
+  /* Mengunci teks murni dalam satu baris horizontal tanpa potong kata */
+  white-space: nowrap !important;
+  display: block !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+/* Sisi Kanan Ilustrasi (Mengunci Posisinya Menempel Sempurna ke Dinding Kanan) */
+.kms-hero-right-visual {
+  flex: 1 !important;
+  display: flex !important;
+  justify-content: flex-end !important;
+  max-width: 420px !important;
+  min-height: 380px !important;
+}
+/* ==========================================================================
+   PERBAIKAN HEADLINE 2 BARIS: ATAS KECIL, BAWAH BESAR SEJAJAR LOGO HEADER
+   ========================================================================== */
+
+.kms-hero {
+  background: radial-gradient(
+    circle at 88% 12%,
+    #eff5ff 0%,
+    #ffffff 65%
+  ) !important;
+  padding: 100px 0 !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  width: 100% !important;
+}
+
+.kms-hero-container {
+  max-width: 100% !important; /* Membebaskan lebar kontainer agar tidak terhimpit di tengah */
+  width: 100% !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important; /* Membuat teks kiri dan ilustrasi kanan saling menjauh */
+
+  /* MARGIN SEJAJAR: Jarak kiri 6% disamakan dengan layout grid global template Anda */
+  padding-left: 6% !important;
+  padding-right: 6% !important;
+  gap: 40px !important;
+}
+
+.kms-hero-left {
+  flex: 1.6 !important;
+  max-width: none !important; /* Membuang sekat lebar agar baris teks panjang bebas bergerak */
+  text-align: left !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+/* Baris Atas: Lebih kecil dan anggun */
+.kms-title-sub {
+  font-family: "Inter", sans-serif !important;
+  font-size: 24px !important;
+  font-weight: 500 !important;
+  line-height: 1.2 !important;
+  color: #475569 !important;
+  margin-bottom: 8px !important;
+  letter-spacing: -0.01em !important;
+  white-space: nowrap !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+/* Baris Bawah: Besar, tebal, biru corporate, dan ANTI-POTONG */
+.kms-title-main {
+  font-family: "Inter", sans-serif !important;
+  font-size: 44px !important;
+  font-weight: 800 !important;
+  line-height: 1.2 !important;
+  color: #0052ff !important;
+  margin-bottom: 24px !important;
+  letter-spacing: -0.03em !important;
+
+  /* MENGUNCI STRUKTUR SATU BARIS HORIZONTAL */
+  white-space: nowrap !important;
+  display: block !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+.kms-desc {
+  font-family: "Inter", sans-serif !important;
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+  color: #64748b !important;
+  margin-bottom: 40px !important;
+  max-width: 540px !important;
+}
+
+/* Kotak Pencarian */
+.kms-search-bar-wrapper {
+  display: flex !important;
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 14px !important;
+  padding: 6px !important;
+  max-width: 480px !important;
+  width: 100% !important;
+  box-shadow: 0 10px 30px -5px rgba(0, 82, 255, 0.06) !important;
+  margin-bottom: 24px !important;
+}
+
+/* Sisi Kanan Ilustrasi */
+.kms-hero-right-visual {
+  flex: 1 !important;
+  display: flex !important;
+  justify-content: flex-end !important;
+  max-width: 420px !important;
+  min-height: 380px !important;
+}
+
+/* Penyesuaian Responsif Layar Kecil */
+@media (max-width: 1200px) {
+  .kms-title-main {
+    font-size: 36px !important;
+  }
+  .kms-title-sub {
+    font-size: 20px !important;
+  }
+}
+
+@media (max-width: 991px) {
+  .kms-hero-container {
+    flex-direction: column !important;
+    text-align: center !important;
+    padding-left: 4% !important;
+    padding-right: 4% !important;
+  }
+  .kms-hero-left {
+    align-items: center !important;
+  }
+  .kms-title-main {
+    white-space: normal !important;
+    font-size: 34px !important;
+  }
+  .kms-title-sub {
+    white-space: normal !important;
+    font-size: 22px !important;
+  }
+  .kms-search-bar-wrapper {
+    margin: 0 auto 24px auto !important;
+  }
+}
+/* ==========================================================================
+   PERBAIKAN WARNA: MIDNIGHT BLUE & DEEP ROYAL BLUE (PERSIS REFERENSI)
+   ========================================================================== */
+
+.kms-hero {
+  /* Latar belakang putih bersih cerah dengan bias biru sangat tipis */
+  background: radial-gradient(
+    circle at 90% 15%,
+    #f1f5f9 0%,
+    #ffffff 70%
+  ) !important;
+  padding: 100px 0 !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.kms-hero-container {
+  max-width: 100% !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding-left: 6% !important; /* Pas sejajar tegak lurus dengan logo navbar atas */
+  padding-right: 6% !important;
+  gap: 40px !important;
+}
+
+.kms-hero-left {
+  flex: 1.6 !important;
+  max-width: none !important;
+  text-align: left !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+/* Baris Atas: Dokumentasi Sistem (Abu-abu Gelap Ringan) */
+.kms-title-sub {
+  font-family: "Inter", sans-serif !important;
+  font-size: 24px !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+  color: #475569 !important; /* Slate gray matte */
+  margin-bottom: 8px !important;
+  letter-spacing: -0.01em !important;
+  white-space: nowrap !important;
+}
+
+/* Baris Bawah: Cepat, Akurat, Terpusat (Midnight Blue Tebal) */
+.kms-title-main {
+  font-family: "Inter", sans-serif !important;
+  font-size: 46px !important;
+  font-weight: 800 !important;
+  line-height: 1.2 !important;
+  color: #0f172a !important; /* KUNCI: Midnight Blue persis gambar acuan */
+  margin-bottom: 24px !important;
+  letter-spacing: -0.03em !important;
+  white-space: nowrap !important;
+  display: block !important;
+}
+
+/* Deskripsi Teks Sekunder */
+.kms-desc {
+  font-family: "Inter", sans-serif !important;
+  font-size: 15px !important;
+  line-height: 1.75 !important;
+  color: #475569 !important; /* Berbasis warna text-secondary corporate */
+  margin-bottom: 40px !important;
+  max-width: 550px !important;
+}
+
+/* Kotak Bar Pencarian Putih Bersih */
+.kms-search-bar-wrapper {
+  display: flex !important;
+  background: #ffffff !important;
+  border: 1px solid #cbd5e1 !important; /* Border abu-abu tipis presisi */
+  border-radius: 14px !important;
+  padding: 6px !important;
+  max-width: 480px !important;
+  width: 100% !important;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.03),
+    0 4px 12px -3px rgba(15, 23, 42, 0.02) !important;
+  margin-bottom: 24px !important;
+}
+
+.kms-search-input-group {
+  display: flex !important;
+  align-items: center !important;
+  flex: 1 !important;
+  padding-left: 14px !important;
+}
+
+/* Icon Kaca Pembesar Biru Royal */
+.kms-search-inside-icon {
+  color: #2563eb !important; /* Biru aslimu */
+  margin-right: 12px !important;
+  font-size: 16px !important;
+}
+
+.kms-search-input-group input {
+  width: 100% !important;
+  border: none !important;
+  outline: none !important;
+  font-size: 14px !important;
+  color: #0f172a !important;
+  background: transparent !important;
+}
+
+.kms-search-input-group input::placeholder {
+  color: #94a3b8 !important;
+}
+
+/* Tombol Submit Pencarian: Murni Biru Royal */
+.kms-search-submit-btn {
+  background-color: #2563eb !important; /* Biru Royal Cerah Sesuai Keinginan */
+  color: #ffffff !important;
+  border: none !important;
+  padding: 12px 30px !important;
+  border-radius: 10px !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: background-color 0.2s ease !important;
+}
+
+.kms-search-submit-btn:hover {
+  background-color: #1d4ed8 !important; /* Warna hover biru navy lembut */
+}
+
+/* Menu Populer Tag di Bawah Search Bar */
+.kms-popular-tags {
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 10px !important;
+  font-size: 13px !important;
+}
+
+.kms-popular-tags .tag-label {
+  color: #475569 !important;
+  font-weight: 500 !important;
+}
+
+.kms-popular-tags .tag-item {
+  background-color: #f1f5f9 !important; /* Background tag abu-abu ultra-light */
+  color: #475569 !important;
+  padding: 6px 14px !important;
+  border-radius: 20px !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+  font-weight: 500 !important;
+  border: 1px solid #e2e8f0 !important;
+}
+
+.kms-popular-tags .tag-item:hover {
+  background-color: #2563eb !important; /* Hover berubah menjadi Biru Royal */
+  color: #ffffff !important;
+  border-color: #2563eb !important;
+}
+
+/* Sisi Kanan: Ilustrasi Grafis Jendela Dashboard */
+.kms-hero-right-visual {
+  flex: 1 !important;
+  display: flex !important;
+  justify-content: flex-end !important;
+  max-width: 420px !important;
+  min-height: 380px !important;
+}
+
+.visual-bg-glow {
+  position: absolute !important;
+  width: 420px !important;
+  height: 420px !important;
+  background: radial-gradient(
+    circle,
+    rgba(37, 99, 235, 0.1) 0%,
+    transparent 70%
+  ) !important;
+  z-index: 1 !important;
+}
+
+.main-window-card {
+  position: relative !important;
+  width: 400px !important;
+  height: 295px !important;
+  background: #ffffff !important;
+  border-radius: 24px !important;
+  box-shadow: 0 25px 60px -15px rgba(15, 23, 42, 0.06) !important;
+  border: 1px solid #e2e8f0 !important;
+  z-index: 2 !important;
+  padding: 20px !important;
+}
+
+.window-dots .dot {
+  background-color: #cbd5e1 !important;
+}
+.window-sidebar-mock {
+  background: #f8fafc !important;
+}
+.window-search-mock {
+  background: #f1f5f9 !important;
+}
+
+/* Menyelaraskan Elemen Folder Berwarna Biru Royal */
+.center-folder-icon {
+  position: absolute !important;
+  top: 52% !important;
+  left: 55% !important;
+  transform: translate(-50%, -45%) !important;
+  width: 135px !important;
+  height: 100px !important;
+}
+.folder-back {
+  width: 100% !important;
+  height: 100% !important;
+  background: #3b82f6 !important;
+  border-radius: 14px !important;
+  position: absolute !important;
+  bottom: 0 !important;
+  box-shadow: 0 15px 30px rgba(37, 99, 235, 0.2) !important;
+}
+.folder-back::before {
+  content: "" !important;
+  width: 45px !important;
+  height: 14px !important;
+  background: #3b82f6 !important;
+  position: absolute !important;
+  top: -6px !important;
+  left: 0 !important;
+  border-radius: 7px 7px 0 0 !important;
+}
+.folder-paper {
+  width: 106px !important;
+  height: 80px !important;
+  background: #ffffff !important;
+  position: absolute !important;
+  bottom: 12px !important;
+  left: 14px !important;
+  border-radius: 7px !important;
+}
+.folder-front {
+  width: 100% !important;
+  height: 82px !important;
+  background: #2563eb !important;
+  position: absolute !important;
+  bottom: 0 !important;
+  border-radius: 0 0 14px 14px !important;
+  clip-path: polygon(0 15%, 100% 0, 100% 100%, 0 100%) !important;
+}
+
+/* Elemen Penunjang Grafis */
+.bar-mock,
+.mock-doc-icon {
+  background-color: #2563eb !important;
+}
+.pie-mock {
+  border-top-color: #2563eb !important;
+  border-right-color: #2563eb !important;
+  background-color: transparent !important;
+}
+.check-mock {
+  background: #10b981 !important;
+}
+.kms-hero-container {
+  max-width: 100% !important; /* Biarkan kontainer melebar penuh agar tidak menumpuk di tengah */
+  width: 100% !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important; /* Memaksa teks kiri dan ilustrasi kanan saling menjauh */
+
+  /* KUNCI UTAMA: Ubah padding ke 6% atau 50px-60px agar sejajar tegak lurus dengan logo header Anda.
+     Jika logo di atas terasa masih sedikit lebih ke kiri, silakan turunkan nilainya ke 5% atau 4.5% 
+  */
+  padding-left: 1% !important;
+  padding-right: 1% !important;
+  gap: 40px !important;
 }
